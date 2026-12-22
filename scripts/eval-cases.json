@@ -1,0 +1,548 @@
+[
+ {
+  "name": "help: holiday article",
+  "today": "2026-12-21",
+  "label": "Claude Help Center",
+  "title": "Holiday 2026 usage promotion",
+  "body": "From December 21, 2026 at 11am PT to January 3, 2027 at 4pm PT, your usage goes twice as far on Pro, Max, Ultra, Team and seat-based Enterprise plans. It's a limited-time thank-you. The 2x applies by itself. Plans that started before December 21 at 10am PT also get one limit reset to use.\nWho gets it?\nPeople on Pro, Max or Ultra whose personal Claude account was created before December 21, 2026 at 10am PT, even if they subscribe during the offer. People with a seat on a Team or seat-based Enterprise plan whose organization was created before then, even if they join during the offer. It can take a few minutes to show. App Store and Google Play subscribers are included. Free plans, usage-based Enterprise plans, HIPAA-enabled Enterprise organizations, and Enterprise plans for government agencies, public schools and public universities aren't included. We may close the offer to new subscribers early. We may leave out accounts flagged for possible abuse. If you think we got it wrong, contact Support. If you switch between Pro, Max and Ultra, you keep the offer. If you move to a Team plan after that time, you may lose it.\nHow does it work?\nDuring the offer, what you use counts half as much toward your five-hour and weekly limits. Your limits don't reset automatically when it starts, but you can use your reset if you have one. What you've already used stays on your usage bar, and it fills half as fast from there. If you're at a limit, it resets as usual. The reset is only for plans that started, and seats added, before December 21 at 10am PT. If you move to or from a Team plan, or your plan ends and you buy it again, you may lose it. Use your reset by December 24 at 11:59pm PT. Find it in Settings > Usage on web, desktop or mobile. If you have usage credits turned on, you may not be offered your reset when you reach a limit. You can use it in Settings > Usage. It clears your five-hour and weekly usage, Fable's included, and your usual reset times don't change. It expires if you don't use it. HIPAA-enabled organizations don't get the reset. If you move to a smaller plan, you can't use it. Verified Ultra accounts have no five-hour limit, so the offer applies to their weekly limit.\nWhere does it apply?\nEverywhere your plan's limits apply, including Claude on web, desktop and mobile, and Claude Code. It doesn't apply to the API, usage credits or other credits. It also doesn't apply when you use Claude or Claude Code through Amazon Bedrock, Claude Platform on AWS, Google Cloud or Microsoft Foundry.\nWhat about Fable?\nOn Max, Ultra and premium seats on Team and seat-based Enterprise plans, Fable use counts half too. On Pro and standard seats, Fable still runs on usage credits, which this offer doesn't cover.\nExtra guest passes\nMax subscribers get 1 extra guest pass and Ultra subscribers get 2, if they've subscribed for at least 31 days, pay on the web and aren't billed in the EU, UK, Switzerland, Norway, Iceland, Liechtenstein, South Korea, Brazil, Israel, India or Indonesia. They arrive over the first few days. If you move from Pro to Max or Ultra during the offer, you get that plan's extra passes too. If you cancel and buy again, the 31 days start over. Each gives a friend who's new to paid Claude 7 days of Pro. After that it renews at Pro's regular price where they live, unless they cancel. If your friend goes on to pay for a plan, you get $10 in usage credits, which expire one year after you get them. The Guest Pass Terms apply.\nWhat happens when it ends?\nYour usage counts at its usual rate again from January 3 at 4pm PT.\nTerms\nThis offer, including the reset, has no cash value, can't be transferred, and may be removed for fraud, abuse or violation of our terms. We may end or change it early. If we do, we'll tell you in the app.\nClaude Code holiday stickers\nClaude Code's holiday letter offers a free sticker pack with Pro, Max, Ultra or Team, including trials and new subscribers. Brilliant, a separate company, takes orders and ships the stickers. You enter your address on its site, under its terms. Order by January 3, 2027.\nTerms\nWhile supplies last, one per person. 18+. Ships only where Brilliant ships. Void where prohibited. We can end it at any time. No cash value. Recipients follow their own employer's gift rules.",
+  "expect": [
+   "reset@2026-12-24T23:59",
+   "extra_usage@2027-01-03T16:00",
+   "other"
+  ]
+ },
+ {
+  "name": "help: holiday article, reset and 2x already reported",
+  "today": "2026-12-22",
+  "label": "Claude Help Center",
+  "title": "Holiday 2026 usage promotion",
+  "body": "From December 21, 2026 at 11am PT to January 3, 2027 at 4pm PT, your usage goes twice as far on Pro, Max, Ultra, Team and seat-based Enterprise plans. It's a limited-time thank-you. The 2x applies by itself. Plans that started before December 21 at 10am PT also get one limit reset to use.\nWho gets it?\nPeople on Pro, Max or Ultra whose personal Claude account was created before December 21, 2026 at 10am PT, even if they subscribe during the offer. People with a seat on a Team or seat-based Enterprise plan whose organization was created before then, even if they join during the offer. It can take a few minutes to show. App Store and Google Play subscribers are included. Free plans, usage-based Enterprise plans, HIPAA-enabled Enterprise organizations, and Enterprise plans for government agencies, public schools and public universities aren't included. We may close the offer to new subscribers early. We may leave out accounts flagged for possible abuse. If you think we got it wrong, contact Support. If you switch between Pro, Max and Ultra, you keep the offer. If you move to a Team plan after that time, you may lose it.\nHow does it work?\nDuring the offer, what you use counts half as much toward your five-hour and weekly limits. Your limits don't reset automatically when it starts, but you can use your reset if you have one. What you've already used stays on your usage bar, and it fills half as fast from there. If you're at a limit, it resets as usual. The reset is only for plans that started, and seats added, before December 21 at 10am PT. If you move to or from a Team plan, or your plan ends and you buy it again, you may lose it. Use your reset by December 24 at 11:59pm PT. Find it in Settings > Usage on web, desktop or mobile. If you have usage credits turned on, you may not be offered your reset when you reach a limit. You can use it in Settings > Usage. It clears your five-hour and weekly usage, Fable's included, and your usual reset times don't change. It expires if you don't use it. HIPAA-enabled organizations don't get the reset. If you move to a smaller plan, you can't use it. Verified Ultra accounts have no five-hour limit, so the offer applies to their weekly limit.\nWhere does it apply?\nEverywhere your plan's limits apply, including Claude on web, desktop and mobile, and Claude Code. It doesn't apply to the API, usage credits or other credits. It also doesn't apply when you use Claude or Claude Code through Amazon Bedrock, Claude Platform on AWS, Google Cloud or Microsoft Foundry.\nWhat about Fable?\nOn Max, Ultra and premium seats on Team and seat-based Enterprise plans, Fable use counts half too. On Pro and standard seats, Fable still runs on usage credits, which this offer doesn't cover.\nExtra guest passes\nMax subscribers get 1 extra guest pass and Ultra subscribers get 2, if they've subscribed for at least 31 days, pay on the web and aren't billed in the EU, UK, Switzerland, Norway, Iceland, Liechtenstein, South Korea, Brazil, Israel, India or Indonesia. They arrive over the first few days. If you move from Pro to Max or Ultra during the offer, you get that plan's extra passes too. If you cancel and buy again, the 31 days start over. Each gives a friend who's new to paid Claude 7 days of Pro. After that it renews at Pro's regular price where they live, unless they cancel. If your friend goes on to pay for a plan, you get $10 in usage credits, which expire one year after you get them. The Guest Pass Terms apply.\nWhat happens when it ends?\nYour usage counts at its usual rate again from January 3 at 4pm PT.\nTerms\nThis offer, including the reset, has no cash value, can't be transferred, and may be removed for fraud, abuse or violation of our terms. We may end or change it early. If we do, we'll tell you in the app.\nClaude Code holiday stickers\nClaude Code's holiday letter offers a free sticker pack with Pro, Max, Ultra or Team, including trials and new subscribers. Brilliant, a separate company, takes orders and ships the stickers. You enter your address on its site, under its terms. Order by January 3, 2027.\nTerms\nWhile supplies last, one per person. 18+. Ships only where Brilliant ships. Void where prohibited. We can end it at any time. No cash value. Recipients follow their own employer's gift rules.",
+  "known": [
+   {
+    "id": 1,
+    "title": "Free limit reset",
+    "ends_at": 1798185540000,
+    "found_at": 1797883200000
+   },
+   {
+    "id": 2,
+    "title": "2x usage",
+    "ends_at": 1799020800000,
+    "found_at": 1797883200000
+   }
+  ],
+  "expect": [
+   "reset=1",
+   "extra_usage=2",
+   "other"
+  ]
+ },
+ {
+  "name": "news: Opus 5.6 launch post",
+  "today": "2026-12-21",
+  "label": "Anthropic news",
+  "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+  "body": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\nClaude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. It’s more conscientious than Opus 5.5, reading sources deeply and doing more to check its work. It shows particular improvements in vision and spatial awareness, making it much better than Opus 5.5 at building simulations and visualizations, assisting in front-end web work, reading dense charts and documents, producing 3D models, and creating its own images and videos.\nClaude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token. It’s more dependable on high-volume work. In everyday conversation, early testers have found its responses clearer and easier to read than those of Sonnet 5.5. We’ve made it the new default model on our Free plan on claude.ai, bringing near-frontier intelligence to all Claude accounts.\nBoth models are rolling out in Claude Duet, our proactive agent for everyday work, and their improved spatial skills contribute to Claude 3D Builds, a new type of artifact where Claude can easily create and refine 3D models from user instructions.\nFor the holidays, we’re increasing usage limits up to 2x for customers on eligible paid plans from December 21 to January 3. See the Availability section for more details.\nWe have implemented a series of strong safeguards for Opus 5.6 and Sonnet 5.6 to prevent misuse in areas that present the highest risk (and we held back the general release of Opus 5.6 to strengthen some of these protections in light of its capabilities). These safeguards cover biology, cybersecurity, a narrow slice of AI research (LLM pretraining, not everyday coding or machine learning), and cryptography; in most cases, the safeguards will redirect certain requests to an earlier model. At present, the safeguards are conservative, and we \n[...]\nFrom a Claude-generated whiteboard-style sketch, Opus 5.6 produced a working app prototype to help a community garden coordinate plans and watering.\nAn example of a long, multi-step task we’d give Claude Opus 5.6 is a credit committee review. In one of our eval tasks, from a one-line prompt, Opus 5.6 read a loan’s full amendment chain, including an amendment filed only as an exhibit. It caught where the company’s filings disagreed with the credit agreement, details Opus 5.5 missed.\nWe are working on a long-term framework for how to responsibly disclose cryptographic findings in stages, in a way that protects the public and advances national security imperatives, but also gives access to cryptographers and the public after a certain period of time following the initial disclosure, in order to promote the discovery of new and stronger encryption and to assist defenders. We sympathize with the concerns of both national security professionals who want to protect the public, and cryptographers who believe disclosure and access are key to effective defense. Our framework will attempt to balance both concerns. We expect to announce additional details soon.\nClaude Opus 5.6 and Sonnet 5.6 are available today on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Foundry. Developers can get started with claude-opus-5-6 and claude-sonnet-5-6 on the Claude Platform. On the Claude apps, both models are available on all paid plans and surfaces, and free users have access to Sonnet 5.6 by default.\nDouble usage limits for the holidays: We’re offering up to twice the usage on eligible Pro, Max, Ultra, Team, and seat-based Enterprise plans from today (December 21) until January 3 at 4 p.m. PT. Claude accounts (or your organization, for Team and Enterprise plans) that were created before December 21 at 10 a.m. PT will receive this automatically. Most users who were already on an eligible plan by then will also get one free banked reset of their usage limits today, to be used by December 24 at 11:59 p.m. PT. Terms apply.\nShareable guest passes: We’re also giving eligible Max and Ultra subscribers extra guest passes to share (one on Max and two on Ultra). This applies to customers who have been subscribed for 31 or more days. Note that extra guest passes are available only to users who pay on the web and are not available in the EU, UK, or a few other countries. Terms apply.\n01Computer use is available on Pro, Max, and Ultra plans in the Claude desktop app and in Claude Code. It is available in beta on Team and Enterprise plans (where the organization owner needs to turn it on).",
+  "expect": [
+   "reset@2026-12-24T23:59",
+   "extra_usage@2027-01-03T16:00"
+  ]
+ },
+ {
+  "name": "x post: holiday promotion",
+  "today": "2026-12-21",
+  "label": "news coverage",
+  "title": "Holiday 2026 usage promotion",
+  "body": "On December 21, 2026, Anthropic announced its Holiday 2026 usage promotion via its official @ClaudeDevs account and the Claude Help Center. Alongside the launch of Opus 5.6 and Sonnet 5.6, the promotion provides eligible paid subscribers with both a one-time free usage reset and 2x usage limits.",
+  "expect": [
+   "reset",
+   "extra_usage"
+  ]
+ },
+ {
+  "name": "tracker: Holiday offer: one free limit reset to use by December 24, plus 2x usage until January 3",
+  "today": "2026-12-21",
+  "label": "clauderesets.com",
+  "title": "Holiday offer: one free limit reset to use by December 24, plus 2x usage until January 3",
+  "body": "Anthropic's Holiday 2026 promotion gives paid plans one limit reset and doubled usage. The reset clears five-hour and weekly usage, including Fable's, and must be used from Settings → Usage by December 24, 2026 at 11:59 PM PT (December 25, 2:59 AM ET). Separately, from December 21 at 11:00 AM PT to January 3, 2027 at 4:00 PM PT, usage counts half as much toward five-hour and weekly limits, automatically. It covers Pro, Max, Ultra, Team and seat-based Enterprise; Free plans are excluded. Subscriber-redeemed reset credit. Stated expiry: 2026-12-24. Check Claude for account availability and the exact deadline. Not counted as an already-applied reset. Announced on 2026-12-21 (exact time not established). Audience: Pro, Max, Ultra, Team and seat-based Enterprise plans that started before December 21, 2026 at 10:00 AM PT. Windows: five_hour, weekly. Source: @AnthropicAI https://support.claude.com/en/articles/19096155",
+  "known": [],
+  "expect": [
+   "reset@2026-12-24T23:59",
+   "extra_usage@2027-01-03T16:00"
+  ]
+ },
+ {
+  "name": "tracker: One free full reset for Pro, Max, Ultra and Team, across all models and limits",
+  "today": "2026-11-10",
+  "label": "clauderesets.com",
+  "title": "One free full reset for Pro, Max, Ultra and Team, across all models and limits",
+  "body": "All Pro, Max, Ultra and Team users have been given one free full reset across all models and limits. Use it anytime before December 10, 2026 at 2:00 PM PT from Settings → Usage or at clau.de/reset. Anthropic says it recently fixed a few small issues that used more limits than intended, and that the Fable resets did little for people who had already hit their weekly limits on all models. Not everyone was affected, but every user on these plans gets the reset. Subscriber-redeemed reset credit. Stated expiry: 2026-12-10. Check Claude for account availability and the exact deadline. Not counted as an already-applied reset. Audience: All Pro, Max, Ultra, and Team users. Windows: five_hour, weekly. Source: @ClaudeDevs https://x.com/ClaudeDevs/status/2120275296637321476",
+  "known": [
+   {
+    "id": 7,
+    "title": "Fable limit reset",
+    "ends_at": 1794902340000,
+    "found_at": 1794254400000
+   },
+   {
+    "id": 8,
+    "title": "Fable models included for a week",
+    "ends_at": 1794902340000,
+    "found_at": 1794254400000
+   }
+  ],
+  "expect": [
+   "reset@2026-12-10T14:00"
+  ]
+ },
+ {
+  "name": "tracker: Fable 5.2: one to three Fable resets for Max, Ultra and Team Premium",
+  "today": "2026-11-09",
+  "label": "clauderesets.com",
+  "title": "Fable 5.2: one to three Fable resets for Max, Ultra and Team Premium",
+  "body": "To mark the Fable 5.2 launch, Max and Ultra subscribers, premium seats on Team plans and premium seats on legacy seat-based Enterprise plans get one to three Fable limit resets, based on how long they have paid: under six months gets one, six to 12 months two, more than 12 months three. A Fable reset gives back the weekly usage spent on Fable models (weekly usage on other models stays) and, if your account has a five-hour limit, refills all of it. Use them by March 8, 2027 from Settings → Usage → Limit resets (\"Reset for free\"). Paid billing must have been in place before November 9, 2026 at 10:00 am PT. Subscriber-redeemed reset credit. Stated expiry: 2027-03-08. Check Claude for account availability and the exact deadline. Not counted as an already-applied reset. Audience: Max and Ultra subscribers, premium seats on Team plans, and premium seats on legacy seat-based Enterprise plans, with paid billing in place before November 9, 2026 at 10:00 am PT. Windows: five_hour, weekly. Source: @ClaudeDevs https://x.com/ClaudeDevs/status/2119868704544711108",
+  "known": [],
+  "expect": []
+ },
+ {
+  "name": "tracker: Fable 5.2: a week of Fable plus one Fable reset for Pro and Team Standard",
+  "today": "2026-11-09",
+  "label": "clauderesets.com",
+  "title": "Fable 5.2: a week of Fable plus one Fable reset for Pro and Team Standard",
+  "body": "Pro subscribers and standard seats on Team plans can use every Fable model within their plan through November 16, 2026 at 11:59 pm PT, for up to 50% of their weekly usage limits, and get one Fable limit reset. The reset gives back weekly usage spent on Fable models and refills the whole five-hour limit. It expires with the week, so use it by November 16 from Settings → Usage → Limit resets (\"Reset for free\"). Paid billing must have been in place before November 9, 2026 at 10:00 am PT. After the week, Fable runs on usage credits again. Subscriber-redeemed reset credit. Stated expiry: 2026-11-16. Check Claude for account availability and the exact deadline. Not counted as an already-applied reset. Audience: Pro subscribers and standard seats on Team plans, with paid billing in place before November 9, 2026 at 10:00 am PT. Windows: five_hour, weekly. Source: @ClaudeDevs https://x.com/ClaudeDevs/status/2119868704544711108",
+  "known": [],
+  "expect": [
+   "model_access@2026-11-16T23:59",
+   "reset@2026-11-16T23:59"
+  ]
+ },
+ {
+  "name": "tracker: Claude Duet: full limit resets for preview members (three on Pro, one on Max and Ultra)",
+  "today": "2026-10-21",
+  "label": "clauderesets.com",
+  "title": "Claude Duet: full limit resets for preview members (three on Pro, one on Max and Ultra)",
+  "body": "Pro, Max and Ultra subscribers with a US Claude account who are admitted to the Claude Duet research preview get full limit resets: three on Pro, one on Max and Ultra. Each one refills both the five-hour session and weekly limits when you use it from Settings → Usage on the web or desktop (\"Reset for free\"). Unused resets expire on December 15, 2026. Admission is by waitlist in waves; Duet itself draws on the same plan limits as chat, including background work. Subscriber-redeemed reset credit. Stated expiry: 2026-12-15. Check Claude for account availability and the exact deadline. Not counted as an already-applied reset. Audience: Pro, Max, and Ultra subscribers with a US Claude account admitted to the Claude Duet research preview. Windows: five_hour, weekly. Corrected (2026-11-10T22:13:44Z): Anthropic updated the Claude Duet help article on November 10, 2026: Pro now gets three full limit resets and Max and Ultra one, Ultra plans are eligible, and unused resets expire December 15, 2026 instead of November 30. Source: @AnthropicAI https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+  "known": [],
+  "expect": [
+   "reset@2026-12-15"
+  ]
+ },
+ {
+  "name": "tracker: Opus 5.5: a reset you can save for later",
+  "today": "2026-09-22",
+  "label": "clauderesets.com",
+  "title": "Opus 5.5: a reset you can save for later",
+  "body": "Pro, Max, and Team users received a banked reset with Opus 5.5 on September 22. Redeem it in Claude under Settings → Usage by October 22; check your account for the exact cutoff and which limits it restores. Subscriber-redeemed reset credit. Stated expiry: 2026-10-22. Check Claude for account availability and the exact deadline. Not counted as an already-applied reset. Audience: Pro, Max, and Team users. Windows: unspecified. Source: @ClaudeDevs https://x.com/ClaudeDevs/status/2102438800836489554",
+  "known": [],
+  "expect": [
+   "reset@2026-10-22"
+  ]
+ },
+ {
+  "name": "tracker: Weekly limits reset for Max plans",
+  "today": "2026-09-04",
+  "label": "clauderesets.com",
+  "title": "Weekly limits reset for Max plans",
+  "body": "Lydia Hallie announced that weekly limits had just been reset for everyone on a Claude Max plan, citing the Fable 5.1 release and a long weekend ahead. The post does not mention 5-hour limits or other plans. Audience: everyone on a Claude Max plan. Windows: weekly. Source: @lydiahallie https://x.com/lydiahallie/status/2095967323412930677",
+  "known": [],
+  "expect": []
+ },
+ {
+  "name": "tracker: 5-hour and weekly limits reset for all users",
+  "today": "2026-09-01",
+  "label": "clauderesets.com",
+  "title": "5-hour and weekly limits reset for all users",
+  "body": "ClaudeDevs announced that, alongside the Fable 5.1 release, 5-hour and weekly limits were reset for all users. Audience: all users. Windows: five_hour, weekly. Source: @ClaudeDevs https://x.com/ClaudeDevs/status/2094856679250919746",
+  "known": [],
+  "expect": [
+   "reset"
+  ]
+ },
+ {
+  "name": "tracker: Limits reset for everyone as Fable 5 returns",
+  "today": "2026-07-01",
+  "label": "clauderesets.com",
+  "title": "Limits reset for everyone as Fable 5 returns",
+  "body": "ClaudeDevs announced that everyone's 5-hour and weekly rate limits were reset, tied to Fable 5 being ready to build with again. Audience: everyone. Windows: five_hour, weekly. Source: @ClaudeDevs https://x.com/ClaudeDevs/status/2072429181565288665",
+  "known": [],
+  "expect": [
+   "reset"
+  ]
+ },
+ {
+  "name": "tracker: Limits reset for users affected by a usage-display bug",
+  "today": "2026-06-19",
+  "label": "clauderesets.com",
+  "title": "Limits reset for users affected by a usage-display bug",
+  "body": "ClaudeDevs reported that about 3% of Claude Code Max and Pro users hit a bug showing an incorrect weekly usage limit, and said 5-hour and weekly limits were being reset for everyone affected. This reset was limited to affected users. Audience: everyone affected (about 3% of Claude Code Max and Pro users). Windows: five_hour, weekly. Source: @ClaudeDevs https://x.com/ClaudeDevs/status/2067802163498352929",
+  "known": [],
+  "expect": [
+   "reset"
+  ]
+ },
+ {
+  "name": "tracker: Limits reset for Pro and Max users after a subagent bug",
+  "today": "2026-06-01",
+  "label": "clauderesets.com",
+  "title": "Limits reset for Pro and Max users after a subagent bug",
+  "body": "ClaudeDevs announced that 5-hour and weekly rate limits were reset for all users on Pro and Max plans, after fixing an issue that made some Claude Code sessions spawn excessive parallel subagents. Audience: all users on Pro and Max plans. Windows: five_hour, weekly. Source: @ClaudeDevs https://x.com/ClaudeDevs/status/2061501787769893055",
+  "known": [],
+  "expect": [
+   "reset"
+  ]
+ },
+ {
+  "name": "tracker: Usage limits reset for all subscribers after the Claude Code post-mortem",
+  "today": "2026-04-23",
+  "label": "clauderesets.com",
+  "title": "Usage limits reset for all subscribers after the Claude Code post-mortem",
+  "body": "After publishing a post-mortem on three Claude Code quality issues, ClaudeDevs announced that usage limits were reset for all subscribers. The post does not say which limit windows were reset. Boris Cherny linked to the post-mortem the same day. Audience: all subscribers. Windows: unspecified. Source: @ClaudeDevs https://x.com/ClaudeDevs/status/2047371123185287223",
+  "known": [],
+  "expect": [
+   "reset"
+  ]
+ },
+ {
+  "name": "help: Fable 5.2 launch offers",
+  "today": "2026-11-09",
+  "label": "Claude Help Center",
+  "title": "Claude Fable 5.2 launch offers",
+  "body": "To mark the launch of Claude Fable 5.2, we’re giving subscribers on eligible paid plans extra Fable usage for a limited time. Plans and seats that include Fable models get one to three Fable resets based on how long they’ve subscribed. Plans and seats that use Fable models with usage credits get Fable models included for one week, plus one Fable reset. This article explains what each plan gets, how a Fable reset works, and how to use one.\nThese offers are available on Pro plans, Max plans, Ultra plans, standard and premium seats on Team plans, and premium seats on legacy seat-based Enterprise plans. They aren’t available on the Free plan, standard seats on legacy seat-based Enterprise plans, self-serve Enterprise plans, or usage-based Enterprise plans.\nWhat each plan gets\nPlan\n| What you get\n|\nPro plans and standard seats on Team plans\n| All Fable models included in your plan for one week, up to 50% of your weekly usage limits, plus one Fable limit reset\n|\nMax plans, Ultra plans, premium seats on Team plans, and premium seats on legacy seat-based Enterprise plans\n| One to three Fable limit resets, depending on how long you’ve subscribed\n|\nBoth offers start when Fable 5.2 launches on November 9, 2026. They cover every Fable model, including Fable 5.2, Fable 5.1, and Fable 5.\nResets go only to accounts with paid billing in place before November 9, 2026 at 10:00 am PT. For Team and Enterprise seats, the organization's billing must have been in place by then. Seat holders must also have joined the organization before then. If your subscription started before then but is still in a free trial, you get your resets once it converts to paid. Self-serve Team trials count as paid.\nResets have no cash value, can't be transferred, and may be removed for fraud, abuse, or violation of our terms.\nHow a Fable limit reset works\nA Fable limit reset does two things:\nWeekly limit: gives you back the usage you’ve spent on Fable models. Usage you’ve spent on other Claude models stays where it is.\nFive-hour limit, if your account has one: refills the whole five-hour window, including usage spent on other models.\nFor example, say you’ve used 80% of your weekly limit: 50% on Fable models and 30% on other models. After a Fable reset, you’re back to 30% of your weekly limit. If your account has a five-hour limit, it’s fully refilled.\nA reset doesn’t raise your limits. It restores usage so you can keep working within your existing limits.\nOnce you use a reset, you can't undo it. Once a cancellation or downgrade takes effect, any reset you haven't used is no longer available on the Free plan or the lower plan. For more information, see What is a limit reset?\nNote: You can use a reset at any time before it expires. You don’t have to wait until you hit a limit.\nVerified Ultra accounts don’t have a five-hour limit, so a reset only affects your weekly limit. Learn more in What is a verified Ultra account?\nFable limit resets based on subscription length\nIf you’re on a Max or Ultra plan, a premium seat on a Team plan, or a premium seat on a legacy seat-based Enterprise plan, the number of Fable resets you get depends on how long you’ve been a paid subscriber:\nSubscription length\n| Fable resets\n|\nLess than six months\n| One\n|\nSix to 12 months\n| Two\n|\nMore than 12 months\n| Three\n|\nSubscription length is measured from the date of your first paid bill. If you subscribed through an app store, it’s measured from your first app store bill. If you canceled and came back, the time since your first paid bill still counts. On Team and Enterprise plans, subscription length is measured from your organization's first paid bill, so every premium seat in an organization gets the same number of resets.\nThese resets expire on March 8, 2027 at 11:59 pm PT. Any resets you haven’t used by then lapse. You can see the expiry date next to your resets in Settings > Usage.\nA week of Fable models included in your plan\nIf you’re on a Pro plan or a standard seat on a Team plan, all Fable models are included in your plan’s weekly usage limits from launch on November 9, 2026 through November 16, 2026 at 11:59 pm PT. During that week, you can use up to 50% of your weekly usage limits on Fable models at no extra cost, the same way plans that include Fable models can. After you use that 50%, or once the week ends, Fable usage is billed to usage credits if you have them turned on.\nYou also get one Fable limit reset if you meet the billing cutoff above. The reset expires on November 16, 2026 at 11:59 pm PT.\nNote: Your default model doesn’t change. To use a Fable model, select it from the model picker.\nImportant: Fable models use your usage limits faster than other Claude models. Keep an eye on your usage in Settings > Usage, and use your Fable reset if you run out of Fable usage before the week is over.\nWhen the week ends, Fable models go back to running on usage credits on Pro plans and standard seats on Team plans. Learn more about Claude Fable models on your plan.\nHow to use a Fable reset\nGo to Settings > Usage.\nUnder Limit resets, select “Reset for free.”\nYour Fable usage is restored right away. You can use a reset at any time before it expires, not only when you’ve reached a limit.\nFrequently asked questions\nDoes a Fable limit reset raise my usage limits?\nNo, your usage limits stay the same, including the cap of 50% of your weekly usage limits on Fable models. A reset gives you back usage you’ve already spent, so you can use Claude more than you otherwise could before your limits reset next. It restores the Fable usage on your weekly limit and, if your account has a five-hour limit, refills that too.\nWhich models does a reset cover?\nEvery Fable model: Fable 5.2, Fable 5.1, and Fable 5. The same goes for the one week of Fable access on Pro plans and standard seats on Team plans.\nWhat happens after the week of included Fable models?\nFable models go back to running on usage credits, and they no longer draw from your plan’s weekly usage limits. Any unused portion of the 50% allowance doesn’t carry over, and an unused reset expires at the end of the window.\nWhy did I get fewer Fable limit resets than someone else?\nThe number of resets is based on how long you've been a paying Claude subscriber, measured at launch from your first paid bill (or your organization's on Team and Enterprise plans), even if you paused or switched plans since. Under six months gets one reset, six to 12 months two, and more than 12 months three.\nI canceled and resubscribed. How is my subscription length counted?\nFrom your first paid bill, not from when you came back. A gap in your subscription doesn’t reset the clock.\nWill I get unused resets back if I resubscribe or upgrade again?\nWe can't guarantee it. Once a cancellation or downgrade takes effect, any reset you haven't used is no longer available on the Free plan or the lower plan. If you return to the same plan or a higher one before the reset's expiry date, check Settings > Usage. If the reset is listed there, you can use it.\nDoes this apply to Team and Enterprise plans?\nStandard seats on Team plans get a week of included Fable models plus one reset. Premium seats on Team plans and premium seats on legacy seat-based Enterprise plans get one to three Fable resets based on subscription length. Standard seats on legacy seat-based Enterprise plans, self-serve Enterprise plans, and usage-based Enterprise plans aren’t included.\nCan I use a Fable limit reset on other models?\nOn your weekly limit, a Fable limit reset only restores usage spent on Fable models. If your account has a five-hour limit, the reset refills all of it, including usage spent on other models.\nCan I use a Fable limit reset on my HIPAA-ready Enterprise plan?\nNo, Fable limit resets are not available for HIPAA-ready Enterprise plans.",
+  "expect": [
+   "model_access@2026-11-16T23:59",
+   "reset@2026-11-16T23:59"
+  ]
+ },
+ {
+  "name": "help: Fable 5.2 launch offers, after they ended",
+  "today": "2026-12-22",
+  "label": "Claude Help Center",
+  "title": "Claude Fable 5.2 launch offers",
+  "body": "To mark the launch of Claude Fable 5.2, we’re giving subscribers on eligible paid plans extra Fable usage for a limited time. Plans and seats that include Fable models get one to three Fable resets based on how long they’ve subscribed. Plans and seats that use Fable models with usage credits get Fable models included for one week, plus one Fable reset. This article explains what each plan gets, how a Fable reset works, and how to use one.\nThese offers are available on Pro plans, Max plans, Ultra plans, standard and premium seats on Team plans, and premium seats on legacy seat-based Enterprise plans. They aren’t available on the Free plan, standard seats on legacy seat-based Enterprise plans, self-serve Enterprise plans, or usage-based Enterprise plans.\nWhat each plan gets\nPlan\n| What you get\n|\nPro plans and standard seats on Team plans\n| All Fable models included in your plan for one week, up to 50% of your weekly usage limits, plus one Fable limit reset\n|\nMax plans, Ultra plans, premium seats on Team plans, and premium seats on legacy seat-based Enterprise plans\n| One to three Fable limit resets, depending on how long you’ve subscribed\n|\nBoth offers start when Fable 5.2 launches on November 9, 2026. They cover every Fable model, including Fable 5.2, Fable 5.1, and Fable 5.\nResets go only to accounts with paid billing in place before November 9, 2026 at 10:00 am PT. For Team and Enterprise seats, the organization's billing must have been in place by then. Seat holders must also have joined the organization before then. If your subscription started before then but is still in a free trial, you get your resets once it converts to paid. Self-serve Team trials count as paid.\nResets have no cash value, can't be transferred, and may be removed for fraud, abuse, or violation of our terms.\nHow a Fable limit reset works\nA Fable limit reset does two things:\nWeekly limit: gives you back the usage you’ve spent on Fable models. Usage you’ve spent on other Claude models stays where it is.\nFive-hour limit, if your account has one: refills the whole five-hour window, including usage spent on other models.\nFor example, say you’ve used 80% of your weekly limit: 50% on Fable models and 30% on other models. After a Fable reset, you’re back to 30% of your weekly limit. If your account has a five-hour limit, it’s fully refilled.\nA reset doesn’t raise your limits. It restores usage so you can keep working within your existing limits.\nOnce you use a reset, you can't undo it. Once a cancellation or downgrade takes effect, any reset you haven't used is no longer available on the Free plan or the lower plan. For more information, see What is a limit reset?\nNote: You can use a reset at any time before it expires. You don’t have to wait until you hit a limit.\nVerified Ultra accounts don’t have a five-hour limit, so a reset only affects your weekly limit. Learn more in What is a verified Ultra account?\nFable limit resets based on subscription length\nIf you’re on a Max or Ultra plan, a premium seat on a Team plan, or a premium seat on a legacy seat-based Enterprise plan, the number of Fable resets you get depends on how long you’ve been a paid subscriber:\nSubscription length\n| Fable resets\n|\nLess than six months\n| One\n|\nSix to 12 months\n| Two\n|\nMore than 12 months\n| Three\n|\nSubscription length is measured from the date of your first paid bill. If you subscribed through an app store, it’s measured from your first app store bill. If you canceled and came back, the time since your first paid bill still counts. On Team and Enterprise plans, subscription length is measured from your organization's first paid bill, so every premium seat in an organization gets the same number of resets.\nThese resets expire on March 8, 2027 at 11:59 pm PT. Any resets you haven’t used by then lapse. You can see the expiry date next to your resets in Settings > Usage.\nA week of Fable models included in your plan\nIf you’re on a Pro plan or a standard seat on a Team plan, all Fable models are included in your plan’s weekly usage limits from launch on November 9, 2026 through November 16, 2026 at 11:59 pm PT. During that week, you can use up to 50% of your weekly usage limits on Fable models at no extra cost, the same way plans that include Fable models can. After you use that 50%, or once the week ends, Fable usage is billed to usage credits if you have them turned on.\nYou also get one Fable limit reset if you meet the billing cutoff above. The reset expires on November 16, 2026 at 11:59 pm PT.\nNote: Your default model doesn’t change. To use a Fable model, select it from the model picker.\nImportant: Fable models use your usage limits faster than other Claude models. Keep an eye on your usage in Settings > Usage, and use your Fable reset if you run out of Fable usage before the week is over.\nWhen the week ends, Fable models go back to running on usage credits on Pro plans and standard seats on Team plans. Learn more about Claude Fable models on your plan.\nHow to use a Fable reset\nGo to Settings > Usage.\nUnder Limit resets, select “Reset for free.”\nYour Fable usage is restored right away. You can use a reset at any time before it expires, not only when you’ve reached a limit.\nFrequently asked questions\nDoes a Fable limit reset raise my usage limits?\nNo, your usage limits stay the same, including the cap of 50% of your weekly usage limits on Fable models. A reset gives you back usage you’ve already spent, so you can use Claude more than you otherwise could before your limits reset next. It restores the Fable usage on your weekly limit and, if your account has a five-hour limit, refills that too.\nWhich models does a reset cover?\nEvery Fable model: Fable 5.2, Fable 5.1, and Fable 5. The same goes for the one week of Fable access on Pro plans and standard seats on Team plans.\nWhat happens after the week of included Fable models?\nFable models go back to running on usage credits, and they no longer draw from your plan’s weekly usage limits. Any unused portion of the 50% allowance doesn’t carry over, and an unused reset expires at the end of the window.\nWhy did I get fewer Fable limit resets than someone else?\nThe number of resets is based on how long you've been a paying Claude subscriber, measured at launch from your first paid bill (or your organization's on Team and Enterprise plans), even if you paused or switched plans since. Under six months gets one reset, six to 12 months two, and more than 12 months three.\nI canceled and resubscribed. How is my subscription length counted?\nFrom your first paid bill, not from when you came back. A gap in your subscription doesn’t reset the clock.\nWill I get unused resets back if I resubscribe or upgrade again?\nWe can't guarantee it. Once a cancellation or downgrade takes effect, any reset you haven't used is no longer available on the Free plan or the lower plan. If you return to the same plan or a higher one before the reset's expiry date, check Settings > Usage. If the reset is listed there, you can use it.\nDoes this apply to Team and Enterprise plans?\nStandard seats on Team plans get a week of included Fable models plus one reset. Premium seats on Team plans and premium seats on legacy seat-based Enterprise plans get one to three Fable resets based on subscription length. Standard seats on legacy seat-based Enterprise plans, self-serve Enterprise plans, and usage-based Enterprise plans aren’t included.\nCan I use a Fable limit reset on other models?\nOn your weekly limit, a Fable limit reset only restores usage spent on Fable models. If your account has a five-hour limit, the reset refills all of it, including usage spent on other models.\nCan I use a Fable limit reset on my HIPAA-ready Enterprise plan?\nNo, Fable limit resets are not available for HIPAA-ready Enterprise plans.",
+  "expect": []
+ },
+ {
+  "name": "help: Fable on your plan (Pro pays credits)",
+  "today": "2026-12-22",
+  "label": "Claude Help Center",
+  "title": "Claude Fable models on your plan",
+  "body": "We previously ran a promotion that allowed you to use up to 50% of your weekly subscription limit on Claude Fable 5 at no extra cost. That promotion ended on July 19, 2026 at 11:59:59 PM PT, and it applied to Fable 5 only. Claude Fable 5.2 and 5.1 were never part of it.\nFable 5 models all work the same way on your plan. On Max plans, Ultra plans, premium seats on Team plans, and premium seats on legacy seat-based Enterprise plans, all three models are a standard part of your plan. On Pro plans, standard seats on Team plans, and standard seats on legacy seat-based Enterprise plans, all three models run on pay-as-you-go usage credits. This article explains how they work on each plan, how to access them, and what happens when you reach your usage limits.\nClaude Fable 5.2, Claude Fable 5.1, and Claude Fable 5 are available on all paid plans (Pro, Max, Ultra, Team, and Enterprise).\nNote: The Claude Fable 5.2 launch offer for Pro plans and standard seats on Team plans ended on November 16, 2026. On other eligible plans, Fable limit resets from the launch expire on March 8, 2027. Learn more about the Claude Fable 5.2 launch offers.\nHow Fable models work on each plan\nMax and Ultra plans, premium seats on Team plans, and premium seats on seat-based Enterprise plans: Fable models are included as a standard part of your plan. You can use up to 50% of your weekly usage limits on Fable models at no extra cost. They draw from your plan's regular weekly usage limits and use them faster than other Claude models. When you reach your Fable limit, you can keep using Fable models with usage credits, or switch to another model to stay within your plan's usage limits.\nPro plans and standard seats on Team plans: Fable models aren’t included in your plan's usage limits. You can use them with usage credits, which let you pay for usage beyond what your plan includes. Eligible Pro and Team standard seats qualified for a one-time credit when Fable 5 moved to usage credits in July 2026. That credit applied to the Fable 5 change only, and there's no equivalent one-time credit for Fable 5.2 or Fable 5.1. Learn more about the Claude Fable 5 one-time free credits promotion.\nStandard seats on seat-based Enterprise plans: Fable models aren’t included in your plan's usage limits. You can use them if your organization has enabled usage credits, which let you pay for usage beyond what your plan includes. Standard seats on seat-based Enterprise plans don't qualify for the one-time promotional credit.\nUsage-based Enterprise plans: Access to Fable models is billed at standard API rates. For current per-model pricing, see our API pricing page.\nClaude API: Access to Fable models is billed at standard API rates. For current per-model pricing, see our API pricing page.\nHow to access Claude Fable models\nYou can access Claude Fable models on:\nClaude on the web\nClaude Mobile\nClaude Desktop\nClaude Cowork\nClaude Code\nClaude Design\nClaude for Microsoft 365\nClaude Tag\nIn Claude on the web, Claude Desktop, and Claude Mobile, select “Fable 5.2,” \"Fable 5.1,\" or “Fable 5” from the model picker. In Claude Code, Fable 5.2 requires version 2.1.321 or later, Fable 5.1 requires version 2.1.255 or later, and Fable 5 requires version 2.1.170 or later. To use Fable models in Claude Cowork, you need to be on the latest version of Claude Desktop.\nWhen you reach your Fable usage limit\nOn Max and Ultra plans, premium seats on Team plans, and premium seats on seat-based Enterprise plans, once you use up to 50% of your weekly usage limits on Fable models, you can continue in one of two ways: keep using Fable models with usage credits, or switch to another Claude model to keep working within your plan's usage limits.\nOn Pro plans, standard seats on Team plans, and standard seats on seat-based Enterprise plans, Fable models run on pay-as-you-go usage credits from the start, since they aren’t included in your plan's usage limits.\nThis works the same way across Claude on the web, Claude Mobile, Claude Desktop, Claude Cowork, and Claude Code. Learn more about usage credits.\nFrequently asked questions\nWhy can’t I see Claude Fable models?\nCheck the following:\nYou’re on a paid Claude plan. Fable models aren't available on the Free plan.\nIf you’re using Claude Code, you’re on version 2.1.321 or later for Fable 5.2, 2.1.255 or later for Fable 5.1, or 2.1.170 or later for Fable 5.\nIf you’re using Cowork, you’re on the latest version of Claude Desktop.\nYour organization hasn't enabled the Fable model you're looking for. On Team and Enterprise plans, an owner controls which models are available.\nWill this use my regular usage limits?\nIt depends on your plan. On the Max and Ultra plans, premium seats on the Team plan, and premium seats on the seat-based Enterprise plan, Fable models count toward your plan's usage limits, and you can use up to 50% of your weekly usage limits on Fable models at no extra cost. On the Pro plan, standard seats on the Team plan, and standard seats on the seat-based Enterprise plan, Fable models run on usage credits rather than your plan's usage limits.\nWill I get 50% more for my weekly limit for Fable models if I’m on the Max or Ultra plan, Team plan with premium seats, or a seat-based Enterprise plan with premium seats?\nNo. You can use up to 50% of your weekly limit on Fable models, but your use of other models draws from the same usage limits and you can never use more than your weekly limit. You can track both in your usage settings.\nI'm on the Pro or Team plan. Why is Fable 5 no longer included?\nThe earlier promotion that included Fable 5 in your plan's weekly usage limits ended on July 19, 2026 at 11:59:59 PM PT. On the Pro plan and standard seats on the Team plan, you can keep using Fable 5 with usage credits or by upgrading to the Max or Ultra plan.\nFable 5.2 and Fable 5.1 work the same way on these plans: outside the limited-time launch offers, neither is included in your plan's usage limits, and neither was part of the earlier promotion.",
+  "expect": []
+ },
+ {
+  "name": "help: what is a limit reset (explainer)",
+  "today": "2026-12-22",
+  "label": "Claude Help Center",
+  "title": "What is a limit reset?",
+  "body": "Limit resets are given occasionally to eligible plans. When you use one, it restores your usage based on the type of reset.\nHow a limit reset works\nDepending on the limit reset shown:\nFive-hour reset. Your five-hour session limit goes back to full right away.\nWeekly reset. Your weekly usage limit goes back to full right away.\nFable limit reset. You get back the weekly usage you’ve spent on Fable models. Usage you’ve spent on other models stays where it is. If your account has a five-hour limit, it’s fully refilled, including usage spent on other models. Learn more in Claude Fable 5.2 launch offers.\nYour weekly limits still reset on their usual day and time.\nYou don’t have to wait until you reach a limit to use it.\nOnce you use it, you can’t undo it.\nIf your limit reset has an expiry, the expiry date will be shown in Settings > Usage.\nA reset doesn't refund extra usage you've already been billed for or change your usage credit balance. Once a cancellation or downgrade takes effect, any reset you haven't used is no longer available on the Free plan or the lower plan. If you return to the same plan or a higher one before the reset expires, we can't guarantee you'll get it back. Check Settings > Usage. If the reset is listed there, you can use it.\nUse your limit reset\nTo use your reset:\nGo to Settings > Usage in Claude on the web, Claude Desktop, or Claude Mobile.\nClick \"Reset for free\" in the Limit resets section.\nConfirm by clicking \"Reset for free.\"\nThe same \"Reset for free\" button appears on the message you see when you reach a limit.\nNote: An unused reset expires on the day and time listed on the offer. The \"Reset for free\" button isn’t currently available in Claude Code in your terminal or IDE, so use Claude in a browser, on Claude Desktop, or on the mobile apps instead. Your usage limits are shared across your Claude account, so the usage a reset restores also applies in Claude Code.",
+  "expect": []
+ },
+ {
+  "name": "help: monthly API credits for Max, Ultra and Team",
+  "today": "2026-12-22",
+  "label": "Claude Help Center",
+  "title": "Monthly API credits for Max, Ultra, and Team plans",
+  "body": "Max, Ultra, and Team plans include monthly credits for the Claude Platform. Use them to build Claude into your own apps and agents with the Claude API. This article explains who's eligible, how to claim your credit, what it covers, and what happens when it runs out.\nAvailable on Max, Ultra, and Team plans, including discounted Team plans. Free, Pro, and Enterprise plans aren't eligible.\nMonthly credits by plan\nPlan\n| Monthly credit\n|\nMax\n| $100\n|\nUltra\n| $200\n|\nTeam (Standard seats)\n| $20 per seat*\n|\nTeam (Premium seats)\n| $100 per seat*\n|\nDiscounted Team plans (Nonprofit, Scientists)\n| $20 USD per Standard seat and $100 USD per Premium seat*\n|\n*On Team plans, credits for all seats are pooled into one monthly balance, capped at $500. For example, a team with three Standard seats and two Premium seats receives $260 a month. The pool is calculated from the seats on the plan when the credits are granted.\nEligibility\nActive plan. Your Max, Ultra, or Team subscription must be active and in good standing.\nSeven days on the plan. New subscribers can claim once they've been on an eligible plan for seven days.\nMobile subscriptions. You can subscribe on the web, iOS, or Android. Claim your credits on claude.ai in a web browser.\nNo payment method needed. You don't need to add a card on Claude Platform to claim or use the credit.\nHow to claim your credit\nTo claim your credit, you link a Claude Console organization to your plan. Credits go to that organization each month.\nBefore you begin, you need:\nOn your Claude plan:\nMax or Ultra: to be the subscriber\nTeam: to be a Primary Owner or Owner\nIn the Console organization: the Owner, Admin, or Billing role. If you don't have a Console organization yet, you can create one during the claim flow or at platform.claude.com.\nTo claim your credit:\nOn claude.ai, go to Settings > Billing as a Max or Ultra subscriber, or Organization settings > Billing as a Team Owner or Primary Owner.\nIn the API credits section, select \"Link organization.\"\nChoose the Console organization you want to receive the credits, or create a new one.\nReview the Supplemental Credit Terms, then Link organization.\nYour credits appear in that organization's balance, ready to use.\nImportant: You can link only one Console organization, and each Console organization can receive credits from only one plan. You can't change the linked organization yourself, so choose the one you plan to build in. To change it later, contact support.\nTip: Sign in to the Claude Console with the same email you use on claude.ai. If you’re seeing errors during the linking flow, please try again in a few hours.\nWhat the credits cover\nThe credits work with any available Claude model on the Claude Platform, including:\nThe Claude API (Messages API and Message Batches API)\nThe Playground in the Claude Console\nClaude Managed Agents\nThe Claude Agent SDK\nThe credits don’t apply to:\nInteractive Claude Code in the terminal, IDE, desktop, or web\nExtra usage in Claude, Claude Code, or Claude Cowork\nClaude on Amazon Bedrock, Google Cloud Vertex AI, or Microsoft Foundry\nClaude usage in third-party apps that’s billed through linked billing\nHow the credits work\nRefreshes each billing cycle. New credits arrive shortly after your plan payment goes through. On annual plans, credits arrive monthly.\nDoesn't roll over. Unused credits expire at the end of each billing cycle.\nUsed first. For usage they cover, your monthly credits are spent before any credits you've purchased.\nShared across the organization. Everyone with an API key in the linked organization draws from the same balance.\nSeparate from your plan limits. The credits don’t change your usage limits in Claude, Claude Code, or Claude Cowork.\nVisible in the Console. All credits appear on the Billing page (platform.claude.com/spending/billing) in the Claude Console with their amount and expiry date.\nWhat happens when your credits run out\nIf the organization has purchased credits or auto-reload, usage continues and draws from those.\nIf the organization has no other credits, API requests stop until your next monthly credits arrive. Usage is never charged to your Claude plan. To keep going, buy credits or turn on auto-reload in the Console.\nIf your organization is invoiced through Anthropic sales, usage beyond the credits is billed as usual.\nIf your plan changes\nCancel, downgrade to an ineligible plan, or refund. New credits stop. Credits you already have stay usable until they expire.\nUpgrade from Max to Ultra. You receive prorated credits right away, then $200 each billing cycle after that.\nMove from Max or Ultra to Team. Your Max or Ultra link ends. A Team Owner or Primary Owner can claim the team's credits once the Team plan has been active for seven days.\nFor Team Owners and Primary Owners\nOne claim for the whole team. One owner links a Console organization and claims the pooled credit, up to $500 a month.\nThe pool follows your seat count. It's calculated from the seats on your plan each time credits are deposited. For example, a team with three Standard seats and two Premium seats receives $260 a month. Adding another Premium seat would increase the next cycle’s credits to $360.\nControl who spends it. Everyone with an API key in the linked organization can use the balance. To limit usage by project or teammate, set workspace spend limits in the Console.\nFrequently asked questions\nWhy can't I use the credits for Claude Code?\nThe credits are for building your own apps and agents on the Claude Platform. They don't cover interactive Claude Code sessions or extra usage after you hit your plan's limits.\nWhy don't I see the offer yet?\nWe’re rolling out API credits over a few days so we might not have gotten to you yet. The offer appears after you've been on an eligible plan for seven days. If you're past seven days and still don't see it, check that you're on a Max, Ultra, or Team plan and that you have one of the required roles. If you think you should be eligible but don’t see the API credits, contact support.\nIs this the same as the Agent SDK credits announced in June?\nNo. That credit isn't available. API credits cover the Claude API, Claude Managed Agents, and the Claude Agent SDK, and you claim it into a Console organization.\nCan I split my credits across multiple organizations?\nNo. Credits go to a single Console organization.\nI'm on a Pro plan. Can I get this credit?\nNo. The credits are available on Max, Ultra, and Team plans only.\nDoes this cover claude -p ?\nAPI credits cover claude -p and the Claude Agent SDK when you run them yourself with an API key from your linked Claude Console organization, because that usage is billed as Agent SDK usage. When you're signed in with your Claude plan instead, claude -p and Agent SDK usage still draw from your plan's usage limits and don't use your API credits. Runs started by the Claude Code GitHub Action, an IDE extension or the Claude desktop app count as Claude Code usage, so API credits don't cover them, even with -p.",
+  "expect": []
+ },
+ {
+  "name": "invented edit: Fable joins Pro",
+  "today": "2027-01-12",
+  "label": "Claude Help Center",
+  "title": "Claude Fable models on your plan",
+  "body": "The article \"Claude Fable models on your plan\" was edited. Text added or reworded:\nPro plans and standard seats on Team plans: Starting January 12, 2027, Fable models are included in your plan. You can use up to 25% of your weekly usage limits on Fable models at no extra cost. Eligible Pro and Team standard seats qualified for a one-time credit when Fable 5 moved to usage credits in July 2026. That credit applied to the Fable 5 change only, and there's no equivalent one-time credit for Fable 5.2 or Fable 5.1. Learn more about the Claude Fable 5 one-time free credits promotion.",
+  "known": [
+   {
+    "id": 1,
+    "title": "Free limit reset",
+    "ends_at": 1798185540000,
+    "found_at": 1797883200000
+   },
+   {
+    "id": 2,
+    "title": "2x usage",
+    "ends_at": 1799020800000,
+    "found_at": 1797883200000
+   }
+  ],
+  "expect": [
+   "model_access"
+  ]
+ },
+ {
+  "name": "invented edit: wording only",
+  "today": "2027-01-12",
+  "label": "Claude Help Center",
+  "title": "Claude Fable models on your plan",
+  "body": "The article \"Claude Fable models on your plan\" was edited. Text added or reworded:\nIf you’re using Claude Code, you’re on version 2.1.340 or later for Fable 5.2, 2.1.255 or later for Fable 5.1, or 2.1.170 or later for Fable 5.",
+  "known": [
+   {
+    "id": 1,
+    "title": "Free limit reset",
+    "ends_at": 1798185540000,
+    "found_at": 1797883200000
+   },
+   {
+    "id": 2,
+    "title": "2x usage",
+    "ends_at": 1799020800000,
+    "found_at": 1797883200000
+   }
+  ],
+  "expect": []
+ },
+ {
+  "name": "news: piloting a speed limit",
+  "today": "2026-12-22",
+  "label": "Anthropic news",
+  "title": "Piloting a speed limit",
+  "body": "01Introduction\nPiloting a speed limit on AI self-improvement\n01Introduction\n02Decision\n03Operationalizing the waiting period into an internal policy\n04Implementing the policy\n05Results from the pilot\n06What we learned\n07Conclusion\nPublishedDec 21, 2026\nCategoryPolicy\nTopicsResponsible Scaling Policy\nMeasurement and mitigation\nInformed lawmakers\nRace to the top\nTraining\nAlignment\nSee more...\nRelated articles\nDec 4, 2026\nMeasuring model capabilities for pacing the frontier\nView more\nIntroduction\nOn November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI. As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research. We recently completed our first waiting period and are sharing what we learned.\nThis pilot is part of a broader effort to keep humans in the loop as AI takes on more of its own development. The more capable AI models become at AI research and development, the faster they can build better models, creating a feedback loop called recursive self-improvement, or RSI. Left unchecked, this process could yield ever more capable models faster than humans can verify that they are safe. In time, it could enable AI to build new models entirely without human involvement or understanding.\nThe faster each model follows the last, the less time there may be to catch problems. A flaw could pass unnoticed from one generation to the next, leaving us with systems that are at once more powerful and harder to correct or control. A waiting period creates deliberate space for human oversight as AI research speeds up. Even a short delay gives us more time to study a new model before using it to improve the next.\nImplementing this delay, however, isn’t straightforward. Capabilities research and safety work can be hard to tell apart, as they involve similar tasks and teams. If we restrict access to a new model too broadly, we could slow the very work that a \n[...]\nThe waiting period met its core goals. Our preliminary results suggest that 0.3% of the new model’s usage went directly to the types of capabilities research we set out to pause, compared with roughly 12% for our previous frontier model in the first 14 days of its use. We plan to keep improving our approach, and we hope our experience helps other AI developers considering similar waiting periods and policymakers considering writing them into law.\nWe estimate 0.3% of Model 8’s usage as measured by compute went to capabilities work during the waiting period, compared with 12% during the first 14 days of Model 7’s use, or a reduction of roughly 98%.3 This estimate doesn’t account for allowed work, such as scientific research, whose results could later be used in training (discussed below).",
+  "known": [
+   {
+    "id": 1,
+    "title": "Free limit reset",
+    "ends_at": 1798185540000,
+    "found_at": 1797883200000
+   },
+   {
+    "id": 2,
+    "title": "2x usage",
+    "ends_at": 1799020800000,
+    "found_at": 1797883200000
+   }
+  ],
+  "expect": []
+ },
+ {
+  "name": "press: Anthropic plays Santa with 2x Claude usage and a limit reset, but there is a catch",
+  "today": "2026-12-22",
+  "label": "news coverage",
+  "title": "Anthropic plays Santa with 2x Claude usage and a limit reset, but there is a catch",
+  "body": "Paid Claude users on Pro, Max, Ultra, Team, and seat-based Enterprise plans are getting automatic 2x usage from December 21 through January 3, along with a one-time limit reset until December 24.",
+  "known": [
+   {
+    "id": 1,
+    "title": "Free limit reset",
+    "ends_at": 1798185540000,
+    "found_at": 1797883200000
+   },
+   {
+    "id": 2,
+    "title": "2x usage",
+    "ends_at": 1799020800000,
+    "found_at": 1797883200000
+   }
+  ],
+  "expect": [
+   "reset=1",
+   "extra_usage=2"
+  ]
+ },
+ {
+  "name": "press: Claude Opus 5.6 and Sonnet 5.6 Launch With Up to Double Usage",
+  "today": "2026-12-22",
+  "label": "news coverage",
+  "title": "Claude Opus 5.6 and Sonnet 5.6 Launch With Up to Double Usage",
+  "body": "Claude Opus 5.6 and Sonnet 5.6 are out. See what changed, which model free users get, the prices, and how long the doubled usage limits last.",
+  "known": [
+   {
+    "id": 1,
+    "title": "Free limit reset",
+    "ends_at": 1798185540000,
+    "found_at": 1797883200000
+   },
+   {
+    "id": 2,
+    "title": "2x usage",
+    "ends_at": 1799020800000,
+    "found_at": 1797883200000
+   }
+  ],
+  "expect": [
+   "extra_usage=2"
+  ]
+ },
+ {
+  "name": "press: Claude Pro, Max, and Ultra subscribers got a free Christmas reset, but it won’t be around for long",
+  "today": "2026-12-22",
+  "label": "news coverage",
+  "title": "Claude Pro, Max, and Ultra subscribers got a free Christmas reset, but it won’t be around for long",
+  "body": "Claude Pro, Max, and Ultra subscribers can claim a free usage reset before Dec. 25 at 11:59 a.m. GMT+4. Anthropic is doubling usage limits through Jan. 3 at 4 p.m. PST for paying subscribers. The ...",
+  "known": [
+   {
+    "id": 1,
+    "title": "Free limit reset",
+    "ends_at": 1798185540000,
+    "found_at": 1797883200000
+   },
+   {
+    "id": 2,
+    "title": "2x usage",
+    "ends_at": 1799020800000,
+    "found_at": 1797883200000
+   }
+  ],
+  "expect": [
+   "reset=1",
+   "extra_usage=2"
+  ]
+ },
+ {
+  "name": "press: Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 at Same Prices",
+  "today": "2026-12-22",
+  "label": "news coverage",
+  "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 at Same Prices",
+  "body": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at $4/$20 and $2/$10 per million tokens. Here are the benchmarks, the holiday usage boost and the ...",
+  "known": [
+   {
+    "id": 1,
+    "title": "Free limit reset",
+    "ends_at": 1798185540000,
+    "found_at": 1797883200000
+   },
+   {
+    "id": 2,
+    "title": "2x usage",
+    "ends_at": 1799020800000,
+    "found_at": 1797883200000
+   }
+  ],
+  "expect": [
+   "extra_usage=2"
+  ]
+ },
+ {
+  "name": "press: Anthropic’s New Claude Restrictions Raise Concerns Over AI Competition",
+  "today": "2026-12-22",
+  "label": "news coverage",
+  "title": "Anthropic’s New Claude Restrictions Raise Concerns Over AI Competition",
+  "body": "Anthropic will limit Claude's help with AI pretraining research from its next Opus model, while its internal research models stay exempt.",
+  "known": [
+   {
+    "id": 1,
+    "title": "Free limit reset",
+    "ends_at": 1798185540000,
+    "found_at": 1797883200000
+   },
+   {
+    "id": 2,
+    "title": "2x usage",
+    "ends_at": 1799020800000,
+    "found_at": 1797883200000
+   }
+  ],
+  "expect": []
+ },
+ {
+  "name": "press: Can You Have Two Claude Ultra Accounts For Claude Code?",
+  "today": "2026-12-22",
+  "label": "news coverage",
+  "title": "Can You Have Two Claude Ultra Accounts For Claude Code?",
+  "body": "Anthropic's terms don't ban one person from paying for two Claude Ultra accounts, but they don't approve it as a way to double your ...",
+  "known": [
+   {
+    "id": 1,
+    "title": "Free limit reset",
+    "ends_at": 1798185540000,
+    "found_at": 1797883200000
+   },
+   {
+    "id": 2,
+    "title": "2x usage",
+    "ends_at": 1799020800000,
+    "found_at": 1797883200000
+   }
+  ],
+  "expect": []
+ },
+ {
+  "name": "press: Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren’t happy",
+  "today": "2026-12-22",
+  "label": "news coverage",
+  "title": "Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren’t happy",
+  "body": "Anthropic is restricting Claude's AI research capabilities, drawing criticism from Jensen Huang, Elon Musk and researchers concerned about concentrated power.",
+  "known": [
+   {
+    "id": 1,
+    "title": "Free limit reset",
+    "ends_at": 1798185540000,
+    "found_at": 1797883200000
+   },
+   {
+    "id": 2,
+    "title": "2x usage",
+    "ends_at": 1799020800000,
+    "found_at": 1797883200000
+   }
+  ],
+  "expect": []
+ },
+ {
+  "name": "press: New Claude Duet Flags Daily Tasks While Your Computer is Turned Off",
+  "today": "2026-12-22",
+  "label": "news coverage",
+  "title": "New Claude Duet Flags Daily Tasks While Your Computer is Turned Off",
+  "body": "Anthropic Claude Duet manages tasks across your connected apps by proactively bringing urgent items to your attention before you have to ask.",
+  "known": [
+   {
+    "id": 1,
+    "title": "Free limit reset",
+    "ends_at": 1798185540000,
+    "found_at": 1797883200000
+   },
+   {
+    "id": 2,
+    "title": "2x usage",
+    "ends_at": 1799020800000,
+    "found_at": 1797883200000
+   }
+  ],
+  "expect": []
+ },
+ {
+  "name": "press: Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at the same price, but there is a catch",
+  "today": "2026-12-22",
+  "label": "news coverage",
+  "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at the same price, but there is a catch",
+  "body": "Anthropic has launched Claude Opus 5.6 and Sonnet 5.6 with major upgrades at the same price, but the new models come with strict limits on cryptography, cybersecurity, and AI research.",
+  "known": [
+   {
+    "id": 1,
+    "title": "Free limit reset",
+    "ends_at": 1798185540000,
+    "found_at": 1797883200000
+   },
+   {
+    "id": 2,
+    "title": "2x usage",
+    "ends_at": 1799020800000,
+    "found_at": 1797883200000
+   }
+  ],
+  "expect": []
+ },
+ {
+  "name": "press: Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 at the Same Price, With Tighter Safeguards",
+  "today": "2026-12-22",
+  "label": "news coverage",
+  "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 at the Same Price, With Tighter Safeguards",
+  "body": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same prices as before. Sonnet 5.6 is now free by default, and paid plans get 2x usage until Jan. 3.",
+  "known": [
+   {
+    "id": 1,
+    "title": "Free limit reset",
+    "ends_at": 1798185540000,
+    "found_at": 1797883200000
+   },
+   {
+    "id": 2,
+    "title": "2x usage",
+    "ends_at": 1799020800000,
+    "found_at": 1797883200000
+   }
+  ],
+  "expect": [
+   "extra_usage=2"
+  ]
+ }
+]
