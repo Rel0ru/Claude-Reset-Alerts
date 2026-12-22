@@ -11,6 +11,7 @@ export default defineConfig({
           TEST_MIGRATIONS: await readD1Migrations("migrations"),
           ALERT_EMAIL: "me@example.com",
           ALERT_PHONE: "+15550100",
+          INKBOX_KEY: "key",
           IMESSAGE_RECONNECT: "Text connect to turn texts back on.",
         },
       },

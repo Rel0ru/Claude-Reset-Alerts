@@ -11,7 +11,7 @@ async function sendIMessage(env: Env, m: Row): Promise<void> {
   const res = await fetch(`https://inkbox.ai/api/v1/imessage/messages?agent_identity_id=${env.INKBOX_IDENTITY_ID}`, {
     method: "POST",
     headers: {
-      "X-API-Key": await env.INKBOX_API_KEY.get(),
+      "X-API-Key": env.INKBOX_KEY,
       "content-type": "application/json",
       "Idempotency-Key": m.id,
     },
@@ -48,12 +48,12 @@ export async function deliver(env: Env, now: number): Promise<void> {
     }
     if (emailAt === null && !m.imessage_only) {
       try {
-        const note = imessageError === "disconnected" ? `\n\n--\n${env.IMESSAGE_RECONNECT}` : "";
+        const trouble = imessageError === "disconnected" ? env.IMESSAGE_RECONNECT : errors[0] && `The text version failed. ${errors[0].slice(0, 120)}`;
         await env.EMAIL.send({
           from: { email: env.EMAIL_FROM, name: "Claude alerts" },
           to: env.ALERT_EMAIL,
           subject: m.subject,
-          text: m.body + note,
+          text: trouble ? `${m.body}\n\n--\n${trouble}` : m.body,
         });
         emailAt = now;
       } catch (e) {

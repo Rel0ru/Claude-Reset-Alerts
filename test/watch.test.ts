@@ -43,7 +43,6 @@ const env = {
       return { messageId: "1" };
     },
   },
-  INKBOX_API_KEY: { get: async () => "key" },
 } as unknown as Env;
 
 /** Advances the clock, then runs the schedule once. */
@@ -194,6 +193,16 @@ describe("when something breaks", () => {
     expect(emails).toHaveLength(1);
     expect(emails[0]!.text).toContain("Text connect to turn texts back on.");
     expect(calls).toBe(1);
+  });
+
+  it("says in the email that the text failed, then texts once the key works again", async () => {
+    inkbox = () => Response.json({ detail: "Unauthorized" }, { status: 401 });
+    await tick();
+    expect(emails[0]!.text).toContain("The text version failed. Error: Inkbox HTTP 401");
+    inkbox = () => Response.json({ id: "x" });
+    await tick();
+    expect(texts).toHaveLength(1);
+    expect(emails).toHaveLength(1);
   });
 
   it("retries a failed email without texting twice", async () => {
