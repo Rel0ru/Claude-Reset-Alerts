@@ -16,13 +16,10 @@
     { "binding": "DB", "database_name": "claude-reset-alerts", "database_id": "c682d61f-3abd-4b90-a572-5dd0cdb661ea" }
   ],
   "send_email": [{ "name": "EMAIL", "allowed_sender_addresses": ["claude-alerts@eazycloud.app"] }],
-  "secrets_store_secrets": [
-    { "binding": "INKBOX_API_KEY", "store_id": "93826fefcf194fe0aa2e9ce9508315c1", "secret_name": "INKBOX_API_KEY" }
-  ],
   "vars": {
     "MODEL": "@cf/thinkingmachines/inkling-2-small",
     "EMAIL_FROM": "claude-alerts@eazycloud.app",
     "INKBOX_IDENTITY_ID": "cef09675-562c-46d0-ad1f-64c6686aad00"
   },
-  "secrets": { "required": ["ALERT_EMAIL", "ALERT_PHONE", "IMESSAGE_RECONNECT"] }
+  "secrets": { "required": ["ALERT_EMAIL", "ALERT_PHONE", "IMESSAGE_RECONNECT", "INKBOX_KEY"] }
 }

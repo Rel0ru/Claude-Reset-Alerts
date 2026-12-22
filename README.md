@@ -23,7 +23,7 @@ messages are saved in D1 before anything is sent, so a failed send is retried on
 
 Email goes through Cloudflare Email Service and always works. iMessage goes through Inkbox, which unlinks a phone after 14 days
 without a message. The Worker sends a short check-in text after 10 quiet days to prevent that, and if the link does drop, the
-next email says how to restore it.
+next email says how to restore it. An email also says so when a text fails for any other reason.
 
 If a source can't be read for a day, or the model fails on an official post, you get a message about that too.
 
@@ -37,8 +37,7 @@ Worker secrets, set with `wrangler secret put <name>`:
 - `ALERT_EMAIL`: where alerts are emailed
 - `ALERT_PHONE`: the iMessage number, as +1XXXXXXXXXX
 - `IMESSAGE_RECONNECT`: the line added to emails when the iMessage link is down
-
-`INKBOX_API_KEY` comes from the account's Secrets Store.
+- `INKBOX_KEY`: Inkbox API key for the identity in `INKBOX_IDENTITY_ID`
 
 ## Development
 
